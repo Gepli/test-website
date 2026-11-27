@@ -1,0 +1,156 @@
+.banner{
+    width : 100%;
+    height: 35vh;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    opacity: 0.4;
+}
+
+.banner .icon{
+    position: absolute;
+    top: 18%;
+    left: 15%;
+    font-size: 7vmin;
+        color:black;
+}
+.banner .b1{
+    position: absolute;
+    top: 20%;
+    left: 30%;
+}
+
+.banner .b2{
+    position: absolute;
+    top: 20%;
+    left: 47.5%;
+}
+
+.banner .b3{
+    position: absolute;
+    top: 20%;
+    left: 71%;
+}
+
+body{
+    font-family: sans-serif;
+}
+
+h1{
+    text-align: center;
+}
+
+.pics{
+    margin-left: 15vw;
+    margin-right: 0vw;
+}
+
+body p{
+    text-align: center;
+    margin-left: 25vw;
+    margin-right: 25vw;
+}
+
+body aside p{
+    text-align: left;
+    margin: 0;
+}
+
+h2{
+    margin-left: 15vw;
+}
+
+a.btn{
+    background-color: rgb(5, 112, 155);
+    font-size: 3.5vmin;
+    color: white !important;
+}
+
+.carousel-item{
+    max-width: 50vw;
+    height: 40vw;
+    align-content: center;
+}
+
+.carousel-item img{
+    max-height: 100%;
+    max-width:  100%;
+    object-fit: contain;
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.carousel{
+    max-height: 40vw;
+    width: 50vw;
+    align-items: center;
+    margin-right: 1vw;
+}
+
+.black{
+    filter: invert(100%);
+}
+
+.clr{
+    clear: both;
+}
+
+.fb{
+    display: flex;
+    align-items: center;
+    max-height: 50vw;
+}
+
+.eloszt{
+    justify-content: space-evenly;
+}
+
+.kicsi{
+    transform: scale(0.7);
+}
+
+main figcaption{
+    text-align: center;
+    font-size: 2vmax;
+}
+
+main figure img{
+    height: 85vh;
+    width: 22vw;
+}
+
+main{
+    min-height: 70vh;
+}
+
+:root{
+    font-size:120%;
+}
+
+a:link {
+    color: rgb(5, 71, 186);
+}
+
+a:visited {
+    color: rgb(9, 0, 93);
+}
+
+a:hover {
+    color: rgb(183, 0, 255);
+}
+
+a:active{
+    color: teal;
+}
+
+.purple{
+    background-color: darkviolet !important;
+    border-color: rgb(126, 1, 180);
+}
+
+.purpleicon{
+    color: darkviolet !important;
+}

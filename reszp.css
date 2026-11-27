@@ -1,0 +1,126 @@
+.banner{
+    width : 100%;
+    height: 35vh;
+    font-family: sans-serif;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    opacity: 0.4;
+}
+
+.banner .icon{
+    position: absolute;
+    top: 18%;
+    left: 15%;
+    font-size: 7vmin;
+    color:black;
+}
+.banner .b1{
+    position: absolute;
+    top: 20%;
+    left: 30%;
+}
+
+.banner .b2{
+    position: absolute;
+    top: 20%;
+    left: 47.5%;
+}
+
+.banner .b3{
+    position: absolute;
+    top: 20%;
+    left: 71%;
+}
+
+
+
+h1{
+    text-align: center;
+}
+
+.pics{
+    margin-left: 15vw;
+    margin-right: 0vw;
+}
+
+body p{
+    text-align: center;
+    margin-left: 25vw;
+    margin-right: 25vw;
+}
+
+h2{
+    margin-left: 15vw;
+}
+
+main{
+    min-height: 70vh;
+}
+
+a.btn{
+    background-color: rgb(5, 112, 155);
+    color: white !important;
+    font-size: 3.5vmin;
+}
+
+body p{
+    font-family: sans-serif;
+}
+
+body{
+    font-family: sans-serif;
+}
+
+
+.fb{
+    display: flex;
+    align-items: center;
+    max-height: 50vw;
+}
+
+.eloszt{
+    justify-content: space-evenly;
+}
+
+.kicsi{
+    transform: scale(0.7);
+}
+
+main figcaption{
+    text-align: center;
+    font-size: 2vmax;
+}
+
+main figure img{
+    height: 85vh;
+    width: 22vw;
+}
+
+
+:root{
+    font-size:120%;
+}
+
+a:link {
+    color: rgb(5, 71, 186);
+}
+
+a:visited {
+    color: rgb(9, 0, 93);
+}
+
+a:hover {
+    color: rgb(183, 0, 255);
+}
+
+a:active{
+    color: teal;
+}
+
+.purple{
+    background-color: darkviolet !important;
+    border-color: rgb(126, 1, 180);
+}

@@ -1,0 +1,134 @@
+
+.square{
+    width: 50vw;
+    background-color: white;
+
+    margin: 5vh auto;
+}
+
+main{
+    min-height: 110vh;
+}
+
+
+.bg{
+    background-image:url("./Iroda.png");
+}
+
+.sm{
+    text-align: left;
+}
+
+.banner{
+    width : 100%;
+    height: 35vh;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    opacity: 0.4;
+}
+
+.banner .icon{
+    position: absolute;
+    top: 18%;
+    left: 15%;
+    font-size: 7vmin;
+        color:black;
+}
+.banner .b1{
+    position: absolute;
+    top: 20%;
+    left: 30%;
+}
+
+.banner .b2{
+    position: absolute;
+    top: 20%;
+    left: 47.5%;
+}
+
+.banner .b3{
+    position: absolute;
+    top: 20%;
+    left: 71%;
+}
+
+
+
+h1{
+    text-align: center;
+}
+
+h2{
+    margin-left: 15vw;
+    margin-top: 15vh;
+}
+
+video{
+    width: 30%;
+    height: auto;
+    object-fit: contain;
+    aspect-ratio: 16 / 9;
+    float:right;
+}
+
+.fv{
+    display: flex;
+    flex-direction: column;
+}
+
+.elem{
+    display:flex;
+
+}
+
+.fsor{
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 2%;
+}
+
+.left{
+    align-items: flex-end;
+    
+}
+
+a.btn{
+    background-color: rgb(5, 112, 155);
+    font-size: 3.5vmin;
+    color: white !important;
+}
+
+body{
+    font-family: sans-serif;
+}
+
+
+
+:root{
+    font-size:120%;
+}
+
+a:link {
+    color: rgb(5, 71, 186);
+}
+
+a:visited {
+    color: rgb(9, 0, 93);
+}
+
+a:hover {
+    color: rgb(183, 0, 255);
+}
+
+a:active{
+    color: teal;
+}
+
+.purple{
+    background-color: darkviolet !important;
+    border-color: rgb(126, 1, 180);
+}
+
