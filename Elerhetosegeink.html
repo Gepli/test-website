@@ -15,119 +15,113 @@
         <div class="banner">
             <img class="d-block mx-auto" src="./KisLogo.png" alt="Dr. Kovács Márton ügyvédi iroda logója">
             <a href="#tartalom" class="visually-hidden-focusable">Ugrás a tartalomra</a>
-        <a href="Kezdolap.html" class="nav-link">
-            <i class="bi bi-house-door-fill icon"></i>
-        </a>
-        <nav>
-        <a class="btn btn-primary b1" href="./Rolunk.html" role="button">Rólunk</a>
-        <a class="btn btn-primary b2" href="./Szakteruleteink.html" role="button">Szakterületeink</a>
-        <a class="btn btn-primary b3 purple" href="./Elerhetosegeink.html" role="button">Elérhetőségeink</a>
-        </nav>
-    </div>
-    <h1>Elérhetőségeink - Dr. Kovács Márton ügyvédi iroda</h1>
-  </header>
+            <a href="Kezdolap.html" class="nav-link" aria-label="Kezdőlap">
+                <i class="bi bi-house-door-fill icon" aria-hidden="true"></i>
+            </a>
+            <nav aria-label="Főmenü">
+                <a class="btn btn-primary b1" href="./Rolunk.html">Rólunk</a>
+                <a class="btn btn-primary b2" href="./Szakteruleteink.html">Szakterületeink</a>
+                <a class="btn btn-primary b3 purple" href="./Elerhetosegeink.html">Elérhetőségeink</a>
+            </nav>
+        </div>
+        <h1>Elérhetőségeink - Dr. Kovács Márton ügyvédi iroda</h1>
+    </header>
   
-  <main class="bg">
-    <div class="square">
-        <div class="fsor">
-        <div class="fv">
-            <p class="sm"><strong>Cím:</strong> 1054 Budapest, Széchenyi utca 12. I/3.</p>
-<p class="sm"><strong>Telefonszám:</strong> +36 1 789 4567</p>
-<p class="sm"><strong>Mobil:</strong> +36 30 456 7890 </p>
-<p class="sm"><strong>E-mail:</strong> <a href="mailto:info@kovacsmartonugyved.hu">info@kovacsmartonugyved.hu</a></p>
-</div>
-<video poster="DrKovacsMarton.png" src="./webdevvid.mp4" controls></video>
-</div>
-<details>
-    <summary>A videó leírása</summary>
-    <p>A videóban Dr. Kovács Márton látható, ahogy a kamera felé fordulva bemutatkozik, beszél az ügyvédi irodáról</p>
+    <main class="bg">
+        <div class="square">
+            <div class="fsor">
+                <div class="fv">
+                    <p class="sm"><strong>Cím:</strong> 1054 Budapest, Széchenyi utca 12. I/3.</p>
+                    <p class="sm"><strong>Telefonszám:</strong> +36 1 789 4567</p>
+                    <p class="sm"><strong>Mobil:</strong> +36 30 456 7890</p>
+                    <p class="sm"><strong>E-mail:</strong> <a href="mailto:info@kovacsmartonugyved.hu">info@kovacsmartonugyved.hu</a></p>
+                </div>
+                <video poster="DrKovacsMarton.png" src="./webdevvid.mp4" controls></video>
+            </div>
 
-    <p>Üdvözlöm! Dr. Kovács Márton vagyok, a Kovács Márton Ügyvédi Iroda alapítója.</p>
+            <details>
+                <summary>A videó leírása</summary>
+                <p>A videóban Dr. Kovács Márton látható, ahogy a kamera felé fordulva bemutatkozik, beszél az ügyvédi irodáról.</p>
+                <p>Üdvözlöm! Dr. Kovács Márton vagyok, a Kovács Márton Ügyvédi Iroda alapítója.</p>
+                <p>Zaj a háttérben, feltehetőleg az egyik kollégától, eközben a kamera láthatóan mozog, mintha kézben tartaná valaki.</p>
+                <p>Több éves tapasztalattal segítjük ügyfeleinket abban, hogy a jogi kérdésekben biztos és átgondolt döntéseket hozhassanak.<br>
+                Legyen szó gazdasági, polgári vagy büntetőjogi ügyről, minden esetben személyre szabott megoldásokra törekszünk, és végigkísérjük ügyfeleinket a teljes folyamat során.<br>
+                Számunkra a bizalom, a diszkréció és a hatékonyság a legfontosabb.<br>
+                Forduljon hozzánk bizalommal – mi az Ön érdekeit képviseljük.</p>
+            </details>
 
-    <p>Zaj a háttérben, feltehetőleg az egyik kollegától, eközben a kamera láthatóan mozog, mintha kézben tartaná valaki</p>
+            <h2 id="tartalom">Ügyfélfogadás előzetes egyeztetéssel:</h2>
+            <form action="mailto:forms@kovacsmartonugyved.hu" method="post" enctype="text/plain">
+                <div class="fsor">
+                    <div class="fv">
+                        <label for="nev">Név</label>
+                        <input type="text" name="Név" id="nev" placeholder="Név" maxlength="30" size="20">
+                    </div>
+                    <div class="fv">
+                        <label for="telo">Telefonszám</label>
+                        <input type="tel" name="Telefonszám" id="telo" placeholder="Telefonszám" maxlength="30" size="20">
+                    </div>
+                </div>
 
-<p>Több éves tapasztalattal segítjük ügyfeleinket abban, hogy a jogi kérdésekben biztos és átgondolt döntéseket hozhassanak.
+                <div class="fsor">
+                    <div class="fv">
+                        <label for="email">Email cím</label>
+                        <input type="email" name="Email cím" id="email" placeholder="Email cím" maxlength="30" size="20">
+                    </div>
+                    <div class="fv">
+                        <div class="elem">
+                            <input type="radio" name="Magan_Vallalkozas" id="Magán" value="Magánszemély">
+                            <label for="Magán">Magánszemély</label>
+                        </div>
+                        <div class="elem">
+                            <input type="radio" name="Magan_Vallalkozas" id="Vállalkozás" value="Vállalkozás">
+                            <label for="Vállalkozás">Vállalkozás</label>
+                        </div>
+                    </div>
+                    <div class="fv">
+                        <div class="elem">
+                            <input type="checkbox" name="Típus" id="Tanácsadás" value="Tanácsadás">
+                            <label for="Tanácsadás">Tanácsadás</label>
+                        </div>
+                        <div class="elem">
+                            <input type="checkbox" name="Típus" id="Per" value="Per">
+                            <label for="Per">Per</label>
+                        </div>
+                        <div class="elem">
+                            <input type="checkbox" name="Típus" id="Szerződés" value="Szerződés">
+                            <label for="Szerződés">Szerződés</label>
+                        </div>
+                    </div>
+                </div>
 
-Legyen szó gazdasági, polgári vagy büntetőjogi ügyről, minden esetben személyre szabott megoldásokra törekszünk, és végigkísérjük ügyfeleinket a teljes folyamat során.
+                <div class="fsor">
+                    <div class="fv">
+                        <label for="Egyéb">Egyéb üzenet</label>
+                        <textarea name="Egyéb üzenet" id="Egyéb" cols="25" rows="3" maxlength="100" placeholder="Az ön üzenete..."></textarea>
+                    </div>
+                    <div class="fv">
+                        <label for="VállalkozásNév">Vállalkozás neve</label>
+                        <input type="text" name="Vállalkozás Név" id="VállalkozásNév" placeholder="Vállalkozás neve, ha van" maxlength="30" size="20">
+                    </div>
+                </div>
 
-Számunkra a bizalom, a diszkréció és a hatékonyság a legfontosabb.
-Forduljon hozzánk bizalommal – mi az Ön érdekeit képviseljük.</p>
-</details>
-
-<h2 id="tartalom">Ügyfélfogadás előzetes egyeztetéssel:</h2>
-<form action="mailto:forms@kovacsmartonugyved.hu" method="post">
-    <div class="fsor">
-        <div class="fv">
-    <label for="nev">Név</label>
-    <input type="text" name="Név" id="nev" placeholder="Név" maxlength="30" size="20">
-    </div>
-    <div class="fv">
-    <label for="telo">Telefonszám</label>
-    <input type="text" name="Telefonszám" id="telo" placeholder="Telefonszám" maxlength="30" size="20">
-    </div>
-    </div>
-    <div class="fsor">
-        <div class="fv">
-    <label for="email">Email cím</label>
-    <input type="text" name="Email cím" id="email" placeholder="Email cím" maxlength="30" size="20">
-    </div>
-    <div class="fv">
-        <div class="elem">
-    <input type="radio" value="Magan" name="Magan_Vallalkozas" id="Magán">
-    <label for="Magán">Magánszemély</label>
-    </div>
-<div class="elem">
-    <input type="radio" value="Vallalkozas" name="Magan_Vallalkozas" id="Vállalkozás">
-    <label for="Vállalkozás">Vállalkozás</label>
-    </div>
-    </div>
-
-    
-    <div class="fv">
-        <div class="elem">
-            <input type="checkbox" value="Tanacsadas" name="Típus" id="Tanácsadás">
-            <label for="Tanácsadás">Tanácsadás</label>
+                <div class="fsor left">
+                    <input type="reset" value="Törlés">
+                    <input type="submit" value="Beküldés">
+                </div>
+            </form>
         </div>
-        <div class="elem">
-            <input type="checkbox" value="Per" name="Típus" id="Per">
-            <label for="Per">Per</label>
-        </div>
-        <div class="elem">
-            <input type="checkbox" value="Szerzodes" name="Típus" id="Szerződés">
-            <label for="Szerződés">Szerződés</label>
-        </div>
-    </div>
-    </div>
-    <div class="fsor">
-        <div class="fv">
-    <label for="Egyéb">Egyéb üzenet</label>
-    <textarea name="Egyéb üzenet" id="Egyéb" cols="25" rows="3" maxlength="100" placeholder="Az ön üzenete..."></textarea>
-    </div>
-    <div class="fv">
-    <label for="VállalkozásNév">Vállalkozás neve</label>
-    <input type="text" name="Vállalkozás Név" id="VállalkozásNév" placeholder="Vállalkozás neve, ha van" maxlength="30" size="20">
-    </div>
-    </div>
-
-    <div class="fsor left">
-        <input type="reset" value="Törlés">
-        <input type="submit" value="Beküldés">
-    </div>
-
-    
-</form>
-</div>
     </main>
 
     <footer>
         <hr>
-        Ezt a honlapot a Budapesti Ügyvédi Kamarában 5823 ügyvédi 
-kamarai nyilvántartási számon bejegyzett <strong>Kovács Márton 
-Ügyvédi Iroda</strong> tartja fenn az ügyvédekre vonatkozó hatályos 
-jogszabályok és belső szabályzatok szerint, amelyek az 
-ügyféljogokra vonatkozó tájékoztatással együtt a 
-<a href="https://www.muk.hu">www.muk.hu</a> és <a href="https://www.bpugyvedikamara.hu">www.bpugyvedikamara.hu</a>
-honlapon érhetőek el.
+        <p>Ezt a honlapot a Budapesti Ügyvédi Kamarában 5823 ügyvédi 
+        kamarai nyilvántartási számon bejegyzett <strong>Kovács Márton 
+        Ügyvédi Iroda</strong> tartja fenn az ügyvédekre vonatkozó hatályos 
+        jogszabályok és belső szabályzatok szerint, amelyek az 
+        ügyféljogokra vonatkozó tájékoztatással együtt a 
+        <a href="https://www.muk.hu">www.muk.hu</a> és <a href="https://www.bpugyvedikamara.hu">www.bpugyvedikamara.hu</a>
+        honlapon érhetőek el.</p>
     </footer>
 </body>
 </html>
