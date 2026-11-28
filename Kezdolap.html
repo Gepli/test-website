@@ -12,80 +12,81 @@
 </head>
 <body>
     <header>
-      <div class="banner">
-        <img class="d-block mx-auto" src="./KisLogo.png" alt="Dr. Kovács Márton ügyvédi iroda logója">
-        <a href="#tartalom" class="visually-hidden-focusable">Ugrás a tartalomra</a>
-        <a href="Kezdolap.html" class="nav-link">
-            <i class="bi bi-house-door-fill icon purpleicon"></i>
-        </a>
-        <nav>
-        <a class="btn btn-primary b1" href="./Rolunk.html" role="button">Rólunk</a>
-        <a class="btn btn-primary b2" href="./Szakteruleteink.html" role="button">Szakterületeink</a>
-        <a class="btn btn-primary b3" href="./Elerhetosegeink.html" role="button">Elérhetőségeink</a>
-        </nav>
-    </div>
-    <h1>Kezdőlap - Dr. Kovács Márton ügyvédi iroda</h1>
-  </header>
+        <div class="banner">
+            <img class="d-block mx-auto" src="./KisLogo.png" alt="Dr. Kovács Márton ügyvédi iroda logója">
+            <a href="#tartalom" class="visually-hidden-focusable">Ugrás a tartalomra</a>
+            <a href="Kezdolap.html" class="nav-link" aria-label="Kezdőlap" aria-current="page">
+                <i class="bi bi-house-door-fill icon purpleicon" aria-hidden="true"></i>
+            </a>
+            <nav aria-label="Főmenü">
+                <a class="btn btn-primary b1" href="./Rolunk.html">Rólunk</a>
+                <a class="btn btn-primary b2" href="./Szakteruleteink.html">Szakterületeink</a>
+                <a class="btn btn-primary b3" href="./Elerhetosegeink.html">Elérhetőségeink</a>
+            </nav>
+        </div>
+        <h1>Kezdőlap - Dr. Kovács Márton ügyvédi iroda</h1>
+    </header>
   
-  <main>
+    <main>
+        <div class="fb">
+            <section class="flex-grow-1">
+                <h2>Tapasztalat</h2>
+                <p class="pics">Irodánk több mint 25 éves tapasztalattal képviseli ügyfeleit polgári 
+                és gazdasági jogi ügyekben, kiemelkedő szakmai precizitással.</p>
+            </section>
 
-    <div class="fb">
-  <section class="flex-grow-1">
-          <h2>Tapasztalat</h2>
-          <p class="pics">Irodánk több mint 25 éves tapasztalattal képviseli ügyfeleit polgári 
-  és gazdasági jogi ügyekben, kiemelkedő szakmai precizitással. </p>
-  </section>
-   <div id="carouselExampleControls" class="carousel slide float-lg-end clearfix">
-  <div class="carousel-inner">
-      <div class="carousel-item active">
-        <img src="./KisLogo.png" class="d-block rounded" alt="A Dr. Kovács Márton ügyvédi iroda logója">
-      </div>
-      <div class="carousel-item">
-        <img src="./DrKovacsMarton.png" class="d-block rounded" alt="Kép Dr. Kovács Mártonról">
-      </div>
-      <div class="carousel-item">
-        <img src="./DrSzaboAnna.png" class="d-block rounded" alt="Kép Dr. Szabó Annáról">
-      </div>
-    <div class="carousel-item">
-      <img src="./DrTothGergely.png" class="d-block rounded" alt="Kép Dr. Tóth Gergelyről">
-    </div>
-    <div class="carousel-item">
-      <img src="./Iroda.png" class="d-block rounded" alt="Kép az ügyvédi irodáról">
-    </div>
-  </div>
-  <button class="carousel-control-prev black" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
-  </button>
-  <button class="carousel-control-next black" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
-  </button>
-</div>
-</div>
-<section class="clr">
-        <h2 id="tartalom">Legnagyobb ügyünk:</h2>
-        <p>
-Irodánk egy több milliárd forint értékű nemzetközi gazdasági 
-jogvitát zárt le sikeresen peren kívül. 
-Ügyfelünk jelentős kártérítéshez jutott, hosszadalmas pereskedés 
-nélkül.</p>
-</section>
-    <aside>
-    <h3>Fontos!</h3>
-    <p>Időpontfoglalás szükséges személyes konzultációhoz.</p>
-</aside>
+            <div id="carouselExampleControls" class="carousel slide float-lg-end clearfix" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="./KisLogo.png" class="d-block rounded" alt="A Dr. Kovács Márton ügyvédi iroda logója">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./DrKovacsMarton.png" class="d-block rounded" alt="Kép Dr. Kovács Mártonról">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./DrSzaboAnna.png" class="d-block rounded" alt="Kép Dr. Szabó Annáról">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./DrTothGergely.png" class="d-block rounded" alt="Kép Dr. Tóth Gergelyről">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./Iroda.png" class="d-block rounded" alt="Kép az ügyvédi irodáról">
+                    </div>
+                </div>
+                <button class="carousel-control-prev black" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Előző</span>
+                </button>
+                <button class="carousel-control-next black" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Következő</span>
+                </button>
+            </div>
+        </div>
+
+        <section class="clr">
+            <h2 id="tartalom">Legnagyobb ügyünk:</h2>
+            <p>Irodánk egy többmilliárd forint értékű nemzetközi gazdasági 
+            jogvitát zárt le sikeresen peren kívül. 
+            Ügyfelünk jelentős kártérítéshez jutott, hosszadalmas pereskedés 
+            nélkül.</p>
+        </section>
+
+        <aside>
+            <h3>Fontos!</h3>
+            <p>Időpontfoglalás szükséges személyes konzultációhoz.</p>
+        </aside>
     </main>
 
     <footer>
         <hr>
         Ezt a honlapot a Budapesti Ügyvédi Kamarában 5823 ügyvédi 
-kamarai nyilvántartási számon bejegyzett <strong>Kovács Márton 
-Ügyvédi Iroda</strong> tartja fenn az ügyvédekre vonatkozó hatályos 
-jogszabályok és belső szabályzatok szerint, amelyek az 
-ügyféljogokra vonatkozó tájékoztatással együtt a 
-<a href="https://www.mük.hu">www.mük.hu</a> és <a href="https://www.bpugyvedikamara.hu">www.bpugyvedikamara.hu</a>
-honlapon érhetőek el.
+        kamarai nyilvántartási számon bejegyzett <strong>Kovács Márton 
+        Ügyvédi Iroda</strong> tartja fenn az ügyvédekre vonatkozó hatályos 
+        jogszabályok és belső szabályzatok szerint, amelyek az 
+        ügyféljogokra vonatkozó tájékoztatással együtt a 
+        <a href="https://www.muk.hu">www.muk.hu</a> és <a href="https://www.bpugyvedikamara.hu">www.bpugyvedikamara.hu</a>
+        honlapon érhetőek el.
     </footer>
 </body>
 </html>
